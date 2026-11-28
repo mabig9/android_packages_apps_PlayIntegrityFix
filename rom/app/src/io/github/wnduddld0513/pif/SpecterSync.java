@@ -319,7 +319,9 @@ final class SpecterSync {
                 changed = true;
             }
         }
-        if (prefs.getBoolean(KEY_STEP_KEYBOX, true)) {
+        // Off unless the user turns it on: the keybox step installs keyboxes from an
+        // online catalog, which this ROM does not do by itself.
+        if (prefs.getBoolean(KEY_STEP_KEYBOX, false)) {
             try {
                 try {
                     KeyboxStore.checkRevocation(context);

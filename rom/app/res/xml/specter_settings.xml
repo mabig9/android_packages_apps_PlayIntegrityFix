@@ -67,7 +67,7 @@
             android:key="step_keybox"
             android:title="@string/step_keybox_title"
             android:summary="@string/step_keybox_summary"
-            android:defaultValue="true" />
+            android:defaultValue="false" />
 
         <SwitchPreferenceCompat
             android:key="step_pif"
